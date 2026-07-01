@@ -1,13 +1,13 @@
 .cabecalho{
 background-color:black;
-color:yellow;
+color:rgb(213, 248, 11);
 text-align: center;
-margim:0 auto;
+margin:0 auto;
 max-width: 800px;
 }
 
 .principal{
-    background-color: yellow;
+    background-color: rgb(253, 253, 12);
     color:black;
 }
 
