@@ -11,3 +11,9 @@ max-width: 800px;
     color:black;
 }
 
+
+.principal-imagem{
+    /*Dimensões da imagem:largura e altura 100 pixels*/
+    width: 100px;
+    height: 100px;
+    
